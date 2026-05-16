@@ -1,0 +1,1001 @@
+measure_id,measure_name,location_id,location_name,country_id,sex_id,sex_name,age_group_id,age_group_name,year_id,rei_id,"""patógeno"""
+1,Deaths,68,Republic of Korea,KOR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,68,Republic of Korea,KOR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,68,Republic of Korea,KOR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,68,Republic of Korea,KOR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,68,Republic of Korea,KOR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,426,Polymicrobial
+6,Incidence,68,Republic of Korea,KOR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,68,Republic of Korea,KOR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,68,Republic of Korea,KOR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,68,Republic of Korea,KOR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,68,Republic of Korea,KOR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,414,Acinetobacter baumannii
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,107,Barbados,BRB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,414,Acinetobacter baumannii
+1,Deaths,116,Saint Lucia,LCA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,112,Grenada,GRD,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,426,Polymicrobial
+6,Incidence,68,Republic of Korea,KOR,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,415,Chlamydia spp
+1,Deaths,114,Haiti,HTI,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,415,Chlamydia spp
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,418,Fungus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,414,Acinetobacter baumannii
+6,Incidence,68,Republic of Korea,KOR,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,68,Republic of Korea,KOR,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,416,Enterobacter spp
+1,Deaths,114,Haiti,HTI,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,415,Chlamydia spp
+6,Incidence,68,Republic of Korea,KOR,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,416,Enterobacter spp
+1,Deaths,67,Japan,JPN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,67,Japan,JPN,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,414,Acinetobacter baumannii
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,416,Enterobacter spp
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,414,Acinetobacter baumannii
+1,Deaths,67,Japan,JPN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,418,Fungus
+1,Deaths,68,Republic of Korea,KOR,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,68,Republic of Korea,KOR,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,68,Republic of Korea,KOR,3,Both,22,All Ages,2021,187,Influenza
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,414,Acinetobacter baumannii
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,68,Republic of Korea,KOR,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,68,Republic of Korea,KOR,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,113,Guyana,GUY,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,418,Fungus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,414,Acinetobacter baumannii
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,414,Acinetobacter baumannii
+6,Incidence,68,Republic of Korea,KOR,3,Both,26,70+ years,2021,187,Influenza
+1,Deaths,114,Haiti,HTI,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,114,Haiti,HTI,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,111,Dominican Republic,DOM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,113,Guyana,GUY,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,106,Bahamas,BHS,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,118,Suriname,SUR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,68,Republic of Korea,KOR,3,Both,22,All Ages,2021,187,Influenza
+1,Deaths,108,Belize,BLZ,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,119,Trinidad and Tobago,TTO,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,417,Escherichia coli
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,414,Acinetobacter baumannii
+1,Deaths,68,Republic of Korea,KOR,3,Both,26,70+ years,2021,187,Influenza
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,106,Bahamas,BHS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,114,Haiti,HTI,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,111,Dominican Republic,DOM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,417,Escherichia coli
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,418,Fungus
+1,Deaths,112,Grenada,GRD,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,393,Group B streptococcus
+1,Deaths,118,Suriname,SUR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,414,Acinetobacter baumannii
+1,Deaths,110,Dominica,DMA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,107,Barbados,BRB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,67,Japan,JPN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,67,Japan,JPN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,108,Belize,BLZ,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,116,Saint Lucia,LCA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,419,Haemophilus influenzae
+1,Deaths,119,Trinidad and Tobago,TTO,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,418,Fungus
+1,Deaths,115,Jamaica,JAM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,114,Haiti,HTI,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,393,Group B streptococcus
+1,Deaths,68,Republic of Korea,KOR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,415,Chlamydia spp
+1,Deaths,106,Bahamas,BHS,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,67,Japan,JPN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,417,Escherichia coli
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,419,Haemophilus influenzae
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,418,Fungus
+1,Deaths,112,Grenada,GRD,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,10,Cambodia,KHM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,414,Acinetobacter baumannii
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,107,Barbados,BRB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,116,Saint Lucia,LCA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,67,Japan,JPN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,393,Group B streptococcus
+1,Deaths,115,Jamaica,JAM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,416,Enterobacter spp
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,415,Chlamydia spp
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,419,Haemophilus influenzae
+1,Deaths,59,Latvia,LVA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,418,Fungus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,108,Belize,BLZ,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,415,Chlamydia spp
+1,Deaths,69,Singapore,SGP,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,416,Enterobacter spp
+1,Deaths,109,Cuba,CUB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,415,Chlamydia spp
+1,Deaths,107,Barbados,BRB,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,10,Cambodia,KHM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2019,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,421,Legionella spp
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,424,Other bacterial pathogen
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,69,Singapore,SGP,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,114,Haiti,HTI,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,114,Haiti,HTI,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,415,Chlamydia spp
+1,Deaths,113,Guyana,GUY,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,113,Guyana,GUY,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,424,Other bacterial pathogen
+1,Deaths,69,Singapore,SGP,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,418,Fungus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,415,Chlamydia spp
+1,Deaths,116,Saint Lucia,LCA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,113,Guyana,GUY,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,109,Cuba,CUB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,111,Dominican Republic,DOM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,111,Dominican Republic,DOM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,109,Cuba,CUB,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,68,Republic of Korea,KOR,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+6,Incidence,67,Japan,JPN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,67,Japan,JPN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,118,Suriname,SUR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,118,Suriname,SUR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,424,Other bacterial pathogen
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,418,Fungus
+1,Deaths,108,Belize,BLZ,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,108,Belize,BLZ,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,414,Acinetobacter baumannii
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2020,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,426,Polymicrobial
+1,Deaths,112,Grenada,GRD,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,119,Trinidad and Tobago,TTO,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,119,Trinidad and Tobago,TTO,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,50,Montenegro,MNE,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2021,426,Polymicrobial
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,111,Dominican Republic,DOM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,416,Enterobacter spp
+1,Deaths,119,Trinidad and Tobago,TTO,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,113,Guyana,GUY,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,415,Chlamydia spp
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,418,Fungus
+6,Incidence,118,Suriname,SUR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,416,Enterobacter spp
+1,Deaths,18,Thailand,THA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,115,Jamaica,JAM,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,424,Other bacterial pathogen
+6,Incidence,110,Dominica,DMA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,59,Latvia,LVA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,112,Grenada,GRD,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,112,Grenada,GRD,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,108,Belize,BLZ,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,416,Enterobacter spp
+6,Incidence,119,Trinidad and Tobago,TTO,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,106,Bahamas,BHS,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,106,Bahamas,BHS,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,416,Enterobacter spp
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,190,Respiratory syncytial virus
+1,Deaths,106,Bahamas,BHS,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,116,Saint Lucia,LCA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,116,Saint Lucia,LCA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,426,Polymicrobial
+6,Incidence,117,Saint Vincent and the Grenadines,VCT,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,424,Other bacterial pathogen
+6,Incidence,111,Dominican Republic,DOM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,115,Jamaica,JAM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,115,Jamaica,JAM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,416,Enterobacter spp
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,82,Greece,GRC,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,414,Acinetobacter baumannii
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,414,Acinetobacter baumannii
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,415,Chlamydia spp
+6,Incidence,106,Bahamas,BHS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2020,426,Polymicrobial
+1,Deaths,52,Romania,ROU,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,421,Legionella spp
+6,Incidence,118,Suriname,SUR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,112,Grenada,GRD,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,107,Barbados,BRB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,107,Barbados,BRB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,426,Polymicrobial
+6,Incidence,82,Greece,GRC,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,110,Dominica,DMA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,416,Enterobacter spp
+1,Deaths,118,Suriname,SUR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,108,Belize,BLZ,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,415,Chlamydia spp
+1,Deaths,18,Thailand,THA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,119,Trinidad and Tobago,TTO,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,414,Acinetobacter baumannii
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,59,Latvia,LVA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,67,Japan,JPN,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,116,Saint Lucia,LCA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,369,Nauru,NRU,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,416,Enterobacter spp
+6,Incidence,117,Saint Vincent and the Grenadines,VCT,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,83,Iceland,ISL,3,Both,23,5-14 years,2019,426,Polymicrobial
+6,Incidence,107,Barbados,BRB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,10,Cambodia,KHM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,10,Cambodia,KHM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,420,Klebsiella pneumoniae
+6,Incidence,115,Jamaica,JAM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,424,Other bacterial pathogen
+6,Incidence,68,Republic of Korea,KOR,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2021,414,Acinetobacter baumannii
+6,Incidence,106,Bahamas,BHS,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,18,Thailand,THA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,82,Greece,GRC,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,415,Chlamydia spp
+6,Incidence,112,Grenada,GRD,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,110,Dominica,DMA,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,10,Cambodia,KHM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,52,Romania,ROU,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,421,Legionella spp
+1,Deaths,95,United Kingdom,GBR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,105,Antigua and Barbuda,ATG,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,72,New Zealand,NZL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,69,Singapore,SGP,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,69,Singapore,SGP,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,71,Australia,AUS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,420,Klebsiella pneumoniae
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,415,Chlamydia spp
+1,Deaths,119,Trinidad and Tobago,TTO,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,116,Saint Lucia,LCA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,393,Group B streptococcus
+6,Incidence,107,Barbados,BRB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,393,Saint Kitts and Nevis,KNA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,115,Jamaica,JAM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,109,Cuba,CUB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,109,Cuba,CUB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,95,United Kingdom,GBR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,423,Mycoplasma
+1,Deaths,35,Georgia,GEO,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,118,Suriname,SUR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,393,Group B streptococcus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,417,Escherichia coli
+6,Incidence,10,Cambodia,KHM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,105,Antigua and Barbuda,ATG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,113,Guyana,GUY,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,113,Guyana,GUY,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,421,Legionella spp
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,71,Australia,AUS,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,420,Klebsiella pneumoniae
+6,Incidence,111,Dominican Republic,DOM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,111,Dominican Republic,DOM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,424,Other bacterial pathogen
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2019,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,423,Mycoplasma
+1,Deaths,72,New Zealand,NZL,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,393,Saint Kitts and Nevis,KNA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,71,Australia,AUS,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2019,414,Acinetobacter baumannii
+6,Incidence,109,Cuba,CUB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,421,Legionella spp
+1,Deaths,108,Belize,BLZ,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,77,Cyprus,CYP,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,110,Dominica,DMA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,110,Dominica,DMA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,118,Suriname,SUR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,118,Suriname,SUR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,416,Enterobacter spp
+6,Incidence,108,Belize,BLZ,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,108,Belize,BLZ,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,111,Dominican Republic,DOM,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,421,Legionella spp
+1,Deaths,72,New Zealand,NZL,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,59,Latvia,LVA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,69,Singapore,SGP,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,18,Thailand,THA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,18,Thailand,THA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,24,15-49 years,2021,187,Influenza
+6,Incidence,119,Trinidad and Tobago,TTO,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,119,Trinidad and Tobago,TTO,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,35,Georgia,GEO,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,72,New Zealand,NZL,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,415,Chlamydia spp
+1,Deaths,95,United Kingdom,GBR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,414,Acinetobacter baumannii
+6,Incidence,117,Saint Vincent and the Grenadines,VCT,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,117,Saint Vincent and the Grenadines,VCT,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2019,426,Polymicrobial
+1,Deaths,116,Saint Lucia,LCA,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,82,Greece,GRC,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,45,Bulgaria,BGR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,423,Mycoplasma
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,418,Fungus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,186,Seychelles,SYC,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,109,Cuba,CUB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,22,All Ages,2021,187,Influenza
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,393,Group B streptococcus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,190,Respiratory syncytial virus
+6,Incidence,112,Grenada,GRD,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,112,Grenada,GRD,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,82,Greece,GRC,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,82,Greece,GRC,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,69,Singapore,SGP,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,416,Enterobacter spp
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,421,Legionella spp
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,414,Acinetobacter baumannii
+1,Deaths,112,Grenada,GRD,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,1990,426,Polymicrobial
+6,Incidence,116,Saint Lucia,LCA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,116,Saint Lucia,LCA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,106,Bahamas,BHS,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,106,Bahamas,BHS,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,417,Escherichia coli
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2021,414,Acinetobacter baumannii
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2020,426,Polymicrobial
+1,Deaths,113,Guyana,GUY,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,418,Fungus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,416,Enterobacter spp
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,43,Albania,ALB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,393,Group B streptococcus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,419,Haemophilus influenzae
+6,Incidence,115,Jamaica,JAM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,115,Jamaica,JAM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,18,Thailand,THA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,417,Escherichia coli
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,416,Enterobacter spp
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,1990,418,Fungus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,393,Group B streptococcus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,427,Pseudomonas aeruginosa
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,1990,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,415,Chlamydia spp
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,417,Escherichia coli
+1,Deaths,44,Bosnia and Herzegovina,BIH,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,1990,418,Fungus
+1,Deaths,45,Bulgaria,BGR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,418,Fungus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,393,Group B streptococcus
+1,Deaths,52,Romania,ROU,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,52,Romania,ROU,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,107,Barbados,BRB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,107,Barbados,BRB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,49,North Macedonia,MKD,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,107,Barbados,BRB,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,52,Romania,ROU,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,419,Haemophilus influenzae
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,1990,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,105,Antigua and Barbuda,ATG,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,418,Fungus
+6,Incidence,10,Cambodia,KHM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,10,Cambodia,KHM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,121,Bolivia (Plurinational State of),BOL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,415,Chlamydia spp
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,419,Haemophilus influenzae
+1,Deaths,59,Latvia,LVA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,59,Latvia,LVA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,115,Jamaica,JAM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2019,418,Fungus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,393,Group B streptococcus
+6,Incidence,95,United Kingdom,GBR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,393,Saint Kitts and Nevis,KNA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,427,Pseudomonas aeruginosa
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2021,426,Polymicrobial
+6,Incidence,18,Thailand,THA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,24,15-49 years,2021,187,Influenza
+6,Incidence,59,Latvia,LVA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,52,Romania,ROU,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,48,Hungary,HUN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,53,Serbia,SRB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,417,Escherichia coli
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,393,Group B streptococcus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,417,Escherichia coli
+1,Deaths,43,Albania,ALB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,417,Escherichia coli
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,418,Fungus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,418,Fungus
+1,Deaths,110,Dominica,DMA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2019,426,Polymicrobial
+6,Incidence,67,Japan,JPN,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2019,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,393,Group B streptococcus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,419,Haemophilus influenzae
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,415,Chlamydia spp
+1,Deaths,44,Bosnia and Herzegovina,BIH,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,190,Respiratory syncytial virus
+1,Deaths,127,El Salvador,SLV,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,50,Montenegro,MNE,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,49,North Macedonia,MKD,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,126,Costa Rica,CRI,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,110,Dominica,DMA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,1990,414,Acinetobacter baumannii
+1,Deaths,23,Kiribati,KIR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2019,426,Polymicrobial
+6,Incidence,69,Singapore,SGP,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,69,Singapore,SGP,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,109,Cuba,CUB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,109,Cuba,CUB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,83,Iceland,ISL,3,Both,23,5-14 years,2019,414,Acinetobacter baumannii
+6,Incidence,52,Romania,ROU,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,59,Latvia,LVA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,427,Pseudomonas aeruginosa
+1,Deaths,113,Guyana,GUY,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,22,All Ages,2021,187,Influenza
+1,Deaths,121,Bolivia (Plurinational State of),BOL,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,419,Haemophilus influenzae
+6,Incidence,95,United Kingdom,GBR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2020,426,Polymicrobial
+6,Incidence,116,Saint Lucia,LCA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2020,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,423,Mycoplasma
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,187,Influenza
+6,Incidence,117,Saint Vincent and the Grenadines,VCT,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,26,Papua New Guinea,PNG,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,81,Germany,DEU,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,424,Other bacterial pathogen
+6,Incidence,107,Barbados,BRB,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,26,70+ years,2021,187,Influenza
+1,Deaths,53,Serbia,SRB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,190,Respiratory syncytial virus
+1,Deaths,35,Georgia,GEO,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,48,Hungary,HUN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2021,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,424,Other bacterial pathogen
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,1990,426,Polymicrobial
+1,Deaths,30,Vanuatu,VUT,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,109,Cuba,CUB,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,58,Estonia,EST,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,44,Bosnia and Herzegovina,BIH,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2020,418,Fungus
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,418,Fungus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,426,Polymicrobial
+1,Deaths,112,Grenada,GRD,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2020,414,Acinetobacter baumannii
+1,Deaths,81,Germany,DEU,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,35,Georgia,GEO,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,35,Georgia,GEO,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,18,Thailand,THA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,18,Thailand,THA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,426,Polymicrobial
+1,Deaths,38,Mongolia,MNG,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,119,Trinidad and Tobago,TTO,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,424,Other bacterial pathogen
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,26,70+ years,2021,187,Influenza
+1,Deaths,50,Montenegro,MNE,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2021,418,Fungus
+1,Deaths,127,El Salvador,SLV,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,53,Serbia,SRB,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,1990,418,Fungus
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,424,Other bacterial pathogen
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,424,Other bacterial pathogen
+1,Deaths,47,Czechia,CZE,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,417,Escherichia coli
+6,Incidence,67,Japan,JPN,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,67,Japan,JPN,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,46,Croatia,HRV,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,126,Costa Rica,CRI,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2021,426,Polymicrobial
+1,Deaths,95,United Kingdom,GBR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,118,Suriname,SUR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,23,Kiribati,KIR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,190,Respiratory syncytial virus
+1,Deaths,55,Slovenia,SVN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,426,Polymicrobial
+1,Deaths,72,New Zealand,NZL,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,72,New Zealand,NZL,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,190,Respiratory syncytial virus
+6,Incidence,18,Thailand,THA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,35,Georgia,GEO,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2021,414,Acinetobacter baumannii
+1,Deaths,71,Australia,AUS,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,71,Australia,AUS,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,416,Enterobacter spp
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,393,Group B streptococcus
+1,Deaths,24,Marshall Islands,MHL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,17,Sri Lanka,LKA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,26,Papua New Guinea,PNG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,81,Germany,DEU,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,67,Japan,JPN,3,Both,25,50-69 years,2021,187,Influenza
+6,Incidence,72,New Zealand,NZL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,416,Enterobacter spp
+1,Deaths,30,Vanuatu,VUT,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,48,Hungary,HUN,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,112,Grenada,GRD,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,421,Legionella spp
+6,Incidence,71,Australia,AUS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,50,Montenegro,MNE,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,424,Other bacterial pathogen
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,424,Other bacterial pathogen
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,19,Timor-Leste,TLS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,421,Legionella spp
+1,Deaths,24,Marshall Islands,MHL,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,393,Saint Kitts and Nevis,KNA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2021,414,Acinetobacter baumannii
+1,Deaths,38,Mongolia,MNG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,106,Bahamas,BHS,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,49,North Macedonia,MKD,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,11,Indonesia,IDN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,115,Jamaica,JAM,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,15,Myanmar,MMR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,52,Romania,ROU,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,52,Romania,ROU,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,47,Czechia,CZE,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,45,Bulgaria,BGR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,417,Escherichia coli
+1,Deaths,46,Croatia,HRV,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,116,Saint Lucia,LCA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,49,North Macedonia,MKD,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,28,Solomon Islands,SLB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,105,Antigua and Barbuda,ATG,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,95,United Kingdom,GBR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,35,Georgia,GEO,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,415,Chlamydia spp
+6,Incidence,95,United Kingdom,GBR,3,Both,22,All Ages,1990,426,Polymicrobial
+1,Deaths,55,Slovenia,SVN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,419,Haemophilus influenzae
+6,Incidence,95,United Kingdom,GBR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,25,Micronesia (Federated States of),FSM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,416,Enterobacter spp
+6,Incidence,108,Belize,BLZ,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,72,New Zealand,NZL,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,47,Czechia,CZE,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,71,Australia,AUS,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,423,Mycoplasma
+1,Deaths,45,Bulgaria,BGR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,45,Bulgaria,BGR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,421,Legionella spp
+1,Deaths,17,Sri Lanka,LKA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,114,Haiti,HTI,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,24,Marshall Islands,MHL,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,111,Dominican Republic,DOM,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,77,Cyprus,CYP,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,114,Haiti,HTI,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,46,Croatia,HRV,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2020,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,425,Other viral etiologies of LRI
+1,Deaths,67,Japan,JPN,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,22,All Ages,2019,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,393,Group B streptococcus
+6,Incidence,95,United Kingdom,GBR,3,Both,26,70+ years,1990,426,Polymicrobial
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2021,418,Fungus
+1,Deaths,19,Timor-Leste,TLS,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,54,Slovakia,SVK,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,95,United Kingdom,GBR,3,Both,25,50-69 years,1990,426,Polymicrobial
+1,Deaths,416,Tuvalu,TUV,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,55,Slovenia,SVN,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,424,Other bacterial pathogen
+6,Incidence,45,Bulgaria,BGR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,420,Klebsiella pneumoniae
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,418,Fungus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,420,Klebsiella pneumoniae
+1,Deaths,44,Bosnia and Herzegovina,BIH,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,44,Bosnia and Herzegovina,BIH,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,67,Japan,JPN,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,59,Latvia,LVA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,59,Latvia,LVA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,49,North Macedonia,MKD,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,49,North Macedonia,MKD,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,22,Fiji,FJI,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,11,Indonesia,IDN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,419,Haemophilus influenzae
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,1990,414,Acinetobacter baumannii
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,393,Group B streptococcus
+1,Deaths,88,Malta,MLT,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,15,Myanmar,MMR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,83,Iceland,ISL,3,Both,23,5-14 years,2021,426,Polymicrobial
+6,Incidence,95,United Kingdom,GBR,3,Both,26,70+ years,2019,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,425,Other viral etiologies of LRI
+1,Deaths,78,Denmark,DNK,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2019,414,Acinetobacter baumannii
+6,Incidence,95,United Kingdom,GBR,3,Both,25,50-69 years,2019,426,Polymicrobial
+1,Deaths,28,Solomon Islands,SLB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2019,414,Acinetobacter baumannii
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,113,Guyana,GUY,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,43,Albania,ALB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,43,Albania,ALB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,419,Haemophilus influenzae
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,419,Haemophilus influenzae
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,418,Fungus
+1,Deaths,25,Micronesia (Federated States of),FSM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,419,Haemophilus influenzae
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,417,Escherichia coli
+1,Deaths,51,Poland,POL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2019,415,Chlamydia spp
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,1990,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,420,Klebsiella pneumoniae
+1,Deaths,107,Barbados,BRB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,423,Mycoplasma
+1,Deaths,68,Republic of Korea,KOR,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,67,Japan,JPN,3,Both,22,All Ages,2021,187,Influenza
+6,Incidence,95,United Kingdom,GBR,3,Both,22,All Ages,2020,426,Polymicrobial
+1,Deaths,88,Malta,MLT,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,78,Denmark,DNK,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,67,Japan,JPN,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,67,Japan,JPN,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,27,Samoa,WSM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,68,Republic of Korea,KOR,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,53,Serbia,SRB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,53,Serbia,SRB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,417,Escherichia coli
+6,Incidence,43,Albania,ALB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,45,Bulgaria,BGR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2020,414,Acinetobacter baumannii
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,393,Group B streptococcus
+6,Incidence,44,Bosnia and Herzegovina,BIH,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,426,Polymicrobial
+6,Incidence,95,United Kingdom,GBR,3,Both,25,50-69 years,2020,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,417,Escherichia coli
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,423,Mycoplasma
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2020,414,Acinetobacter baumannii
+6,Incidence,49,North Macedonia,MKD,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,29,Tonga,TON,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,416,Tuvalu,TUV,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,54,Slovakia,SVK,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,420,Klebsiella pneumoniae
+1,Deaths,117,Saint Vincent and the Grenadines,VCT,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,77,Cyprus,CYP,3,Both,23,5-14 years,2020,426,Polymicrobial
+6,Incidence,95,United Kingdom,GBR,3,Both,26,70+ years,2020,426,Polymicrobial
+1,Deaths,95,United Kingdom,GBR,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,425,Other viral etiologies of LRI
+1,Deaths,95,United Kingdom,GBR,3,Both,1,Under 5,2019,418,Fungus
+1,Deaths,50,Montenegro,MNE,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,50,Montenegro,MNE,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,83,Iceland,ISL,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,22,Fiji,FJI,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2021,415,Chlamydia spp
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,420,Klebsiella pneumoniae
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,415,Chlamydia spp
+1,Deaths,95,United Kingdom,GBR,3,Both,1,Under 5,1990,418,Fungus
+1,Deaths,78,Denmark,DNK,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,58,Estonia,EST,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,121,Bolivia (Plurinational State of),BOL,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,121,Bolivia (Plurinational State of),BOL,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,423,Mycoplasma
+1,Deaths,416,Tuvalu,TUV,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,35,Georgia,GEO,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,35,Georgia,GEO,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,67,Japan,JPN,3,Both,26,70+ years,2021,187,Influenza
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2021,426,Polymicrobial
+1,Deaths,51,Poland,POL,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,69,Singapore,SGP,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,82,Greece,GRC,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,51,Poland,POL,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,22,All Ages,2021,426,Polymicrobial
+6,Incidence,53,Serbia,SRB,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,25,50-69 years,2021,426,Polymicrobial
+1,Deaths,369,Nauru,NRU,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,59,Latvia,LVA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,43,Albania,ALB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2020,426,Polymicrobial
+6,Incidence,121,Bolivia (Plurinational State of),BOL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,48,Hungary,HUN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,48,Hungary,HUN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,2021,414,Acinetobacter baumannii
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,420,Klebsiella pneumoniae
+6,Incidence,44,Bosnia and Herzegovina,BIH,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,27,Samoa,WSM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,24,15-49 years,2021,414,Acinetobacter baumannii
+6,Incidence,49,North Macedonia,MKD,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,423,Mycoplasma
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,421,Legionella spp
+1,Deaths,30,Vanuatu,VUT,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,30,Vanuatu,VUT,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,1990,416,Enterobacter spp
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2020,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,427,Pseudomonas aeruginosa
+6,Incidence,48,Hungary,HUN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,17,Sri Lanka,LKA,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,417,Escherichia coli
+1,Deaths,26,Papua New Guinea,PNG,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,26,Papua New Guinea,PNG,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,424,Other bacterial pathogen
+6,Incidence,50,Montenegro,MNE,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,23,Kiribati,KIR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,23,Kiribati,KIR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,29,Tonga,TON,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,95,United Kingdom,GBR,3,Both,24,15-49 years,1990,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,421,Legionella spp
+6,Incidence,95,United Kingdom,GBR,3,Both,26,70+ years,2021,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,1990,418,Fungus
+1,Deaths,67,Japan,JPN,3,Both,22,All Ages,2021,187,Influenza
+1,Deaths,29,Tonga,TON,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,423,Mycoplasma
+1,Deaths,416,Tuvalu,TUV,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2021,416,Enterobacter spp
+1,Deaths,127,El Salvador,SLV,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,127,El Salvador,SLV,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,20,Viet Nam,VNM,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,67,Japan,JPN,3,Both,26,70+ years,2021,187,Influenza
+6,Incidence,53,Serbia,SRB,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,424,Other bacterial pathogen
+6,Incidence,72,New Zealand,NZL,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,72,New Zealand,NZL,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,25,Micronesia (Federated States of),FSM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,81,Germany,DEU,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,81,Germany,DEU,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,127,El Salvador,SLV,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,83,Iceland,ISL,3,Both,23,5-14 years,2019,415,Chlamydia spp
+1,Deaths,126,Costa Rica,CRI,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,126,Costa Rica,CRI,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,58,Estonia,EST,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,419,Haemophilus influenzae
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2020,415,Chlamydia spp
+1,Deaths,46,Croatia,HRV,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,46,Croatia,HRV,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2021,423,Mycoplasma
+6,Incidence,23,Kiribati,KIR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,47,Czechia,CZE,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,47,Czechia,CZE,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,121,Bolivia (Plurinational State of),BOL,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2021,415,Chlamydia spp
+1,Deaths,112,Grenada,GRD,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,71,Australia,AUS,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,71,Australia,AUS,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,186,Seychelles,SYC,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,421,Legionella spp
+1,Deaths,369,Nauru,NRU,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,95,United Kingdom,GBR,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,126,Costa Rica,CRI,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,38,Mongolia,MNG,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,38,Mongolia,MNG,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,380,Palau,PLW,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,81,Germany,DEU,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2019,414,Acinetobacter baumannii
+1,Deaths,106,Bahamas,BHS,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,26,Papua New Guinea,PNG,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,126,Costa Rica,CRI,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,10,Cambodia,KHM,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,1990,426,Polymicrobial
+6,Incidence,30,Vanuatu,VUT,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,50,Montenegro,MNE,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,1990,416,Enterobacter spp
+6,Incidence,48,Hungary,HUN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,116,Saint Lucia,LCA,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2019,393,Group B streptococcus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,421,Legionella spp
+1,Deaths,17,Sri Lanka,LKA,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,17,Sri Lanka,LKA,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2019,416,Enterobacter spp
+6,Incidence,66,Brunei Darussalam,BRN,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,424,Other bacterial pathogen
+6,Incidence,114,Haiti,HTI,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,114,Haiti,HTI,3,Both,24,15-49 years,2021,187,Influenza
+6,Incidence,71,Australia,AUS,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,187,Influenza
+6,Incidence,114,Haiti,HTI,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,55,Slovenia,SVN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,55,Slovenia,SVN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,82,Greece,GRC,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,82,Greece,GRC,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,19,Timor-Leste,TLS,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,19,Timor-Leste,TLS,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2020,393,Group B streptococcus
+1,Deaths,11,Indonesia,IDN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,11,Indonesia,IDN,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,1990,421,Legionella spp
+1,Deaths,90,Norway,NOR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,393,Saint Kitts and Nevis,KNA,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,43,Albania,ALB,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,82,Greece,GRC,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2021,428,Staphylococcus aureus
+6,Incidence,114,Haiti,HTI,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,95,United Kingdom,GBR,3,Both,1,Under 5,2020,418,Fungus
+6,Incidence,45,Bulgaria,BGR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,45,Bulgaria,BGR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,38,Mongolia,MNG,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,46,Croatia,HRV,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,1990,423,Mycoplasma
+6,Incidence,47,Czechia,CZE,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2020,420,Klebsiella pneumoniae
+6,Incidence,127,El Salvador,SLV,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,1990,416,Enterobacter spp
+6,Incidence,52,Romania,ROU,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,35,Georgia,GEO,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,50,Montenegro,MNE,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,20,Viet Nam,VNM,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,55,Slovenia,SVN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2019,416,Enterobacter spp
+1,Deaths,15,Myanmar,MMR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,15,Myanmar,MMR,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,419,Haemophilus influenzae
+6,Incidence,81,Germany,DEU,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,183,Mauritius,MUS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2019,421,Legionella spp
+6,Incidence,114,Haiti,HTI,3,Both,22,All Ages,2021,187,Influenza
+1,Deaths,66,Brunei Darussalam,BRN,3,Both,1,Under 5,2021,190,Respiratory syncytial virus
+6,Incidence,23,Kiribati,KIR,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,24,15-49 years,2020,416,Enterobacter spp
+1,Deaths,44,Bosnia and Herzegovina,BIH,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,105,Antigua and Barbuda,ATG,3,Both,23,5-14 years,2019,426,Polymicrobial
+1,Deaths,24,Marshall Islands,MHL,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,24,Marshall Islands,MHL,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,126,Costa Rica,CRI,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,95,United Kingdom,GBR,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,58,Estonia,EST,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2020,426,Polymicrobial
+6,Incidence,72,New Zealand,NZL,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,69,Singapore,SGP,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,26,Papua New Guinea,PNG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,186,Seychelles,SYC,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,49,North Macedonia,MKD,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,49,North Macedonia,MKD,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,44,Bosnia and Herzegovina,BIH,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,44,Bosnia and Herzegovina,BIH,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,30,Vanuatu,VUT,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,90,Norway,NOR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,50,Montenegro,MNE,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,95,United Kingdom,GBR,3,Both,24,15-49 years,2019,426,Polymicrobial
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2020,428,Staphylococcus aureus
+1,Deaths,114,Haiti,HTI,3,Both,25,50-69 years,2021,187,Influenza
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,2019,393,Group B streptococcus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2021,427,Pseudomonas aeruginosa
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,54,Slovakia,SVK,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,98,Chile,CHL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,23,Kiribati,KIR,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,380,Palau,PLW,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,14,Maldives,MDV,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2021,427,Pseudomonas aeruginosa
+1,Deaths,88,Malta,MLT,3,Both,23,5-14 years,2020,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,424,Other bacterial pathogen
+1,Deaths,127,El Salvador,SLV,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,74,Andorra,AND,3,Both,1,Under 5,1990,418,Fungus
+1,Deaths,90,Norway,NOR,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,24,Marshall Islands,MHL,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,421,Legionella spp
+6,Incidence,17,Sri Lanka,LKA,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2020,420,Klebsiella pneumoniae
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2019,421,Legionella spp
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2020,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,22,All Ages,2019,414,Acinetobacter baumannii
+6,Incidence,19,Timor-Leste,TLS,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,46,Croatia,HRV,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,25,50-69 years,2021,187,Influenza
+6,Incidence,47,Czechia,CZE,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,38,Mongolia,MNG,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,11,Indonesia,IDN,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+1,Deaths,82,Greece,GRC,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,43,Albania,ALB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,43,Albania,ALB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+6,Incidence,55,Slovenia,SVN,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+1,Deaths,59,Latvia,LVA,3,Both,23,5-14 years,2021,187,Influenza
+1,Deaths,28,Solomon Islands,SLB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,28,Solomon Islands,SLB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,1990,426,Polymicrobial
+1,Deaths,95,United Kingdom,GBR,3,Both,1,Under 5,2021,418,Fungus
+1,Deaths,369,Nauru,NRU,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,69,Singapore,SGP,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,416,Tuvalu,TUV,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,416,Tuvalu,TUV,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,74,Andorra,AND,3,Both,23,5-14 years,2020,427,Pseudomonas aeruginosa
+1,Deaths,380,Palau,PLW,3,Both,23,5-14 years,2019,416,Enterobacter spp
+1,Deaths,87,Luxembourg,LUX,3,Both,23,5-14 years,2020,415,Chlamydia spp
+6,Incidence,15,Myanmar,MMR,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,1,Under 5,2020,416,Enterobacter spp
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2021,420,Klebsiella pneumoniae
+6,Incidence,95,United Kingdom,GBR,3,Both,26,70+ years,2019,414,Acinetobacter baumannii
+6,Incidence,111,Dominican Republic,DOM,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,2019,420,Klebsiella pneumoniae
+1,Deaths,55,Slovenia,SVN,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,34,Azerbaijan,AZE,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,95,United Kingdom,GBR,3,Both,23,5-14 years,1990,416,Enterobacter spp
+6,Incidence,108,Belize,BLZ,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,2019,427,Pseudomonas aeruginosa
+6,Incidence,53,Serbia,SRB,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+6,Incidence,53,Serbia,SRB,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,2020,416,Enterobacter spp
+1,Deaths,369,Nauru,NRU,3,Both,26,70+ years,2021,190,Respiratory syncytial virus
+6,Incidence,57,Belarus,BLR,3,Both,1,Under 5,2019,426,Polymicrobial
+1,Deaths,367,Monaco,MCO,3,Both,1,Under 5,1990,426,Polymicrobial
+1,Deaths,95,United Kingdom,GBR,3,Both,23,5-14 years,2021,426,Polymicrobial
+1,Deaths,83,Iceland,ISL,3,Both,23,5-14 years,2019,416,Enterobacter spp
+1,Deaths,25,Micronesia (Federated States of),FSM,3,Both,23,5-14 years,2021,190,Respiratory syncytial virus
+1,Deaths,25,Micronesia (Federated States of),FSM,3,Both,24,15-49 years,2021,190,Respiratory syncytial virus
+1,Deaths,183,Mauritius,MUS,3,Both,25,50-69 years,2021,190,Respiratory syncytial virus
+6,Incidence,108,Belize,BLZ,3,Both,23,5-14 years,2021,187,Influenza
+6,Incidence,108,Belize,BLZ,3,Both,24,15-49 years,2021,187,Influenza
+1,Deaths,367,Monaco,MCO,3,Both,23,5-14 years,1990,420,Klebsiella pneumoniae
+1,Deaths,396,San Marino,SMR,3,Both,1,Under 5,1990,415,Chlamydia spp
+6,Incidence,109,Cuba,CUB,3,Both,1,Under 5,2021,187,Influenza
+1,Deaths,396,San Marino,SMR,3,Both,23,5-14 years,2019,428,Staphylococcus aureus
+1,Deaths,367,Monaco,MCO,3,Both,24,15-49 years,1990,426,Polymicrobial
+6,Incidence,8,Taiwan (Province of China),TWN,3,Both,1,Under 5,2019,414,Acinetobacter baumannii
+6,Incidence,10,Cambodia,KHM,3,Both,22,All Ages,2021,190,Respiratory syncytial virus
+6,Incidence,116,Saint Lucia,LCA,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,110,Dominica,DMA,3,Both,1,Under 5,2021,187,Influenza
+6,Incidence,110,Dominica,DMA,3,Both,23,5-14 years,2021,187,Influenza
